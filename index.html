@@ -1,1 +1,47 @@
-index.html
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education Suvidha</title>
+<style>
+body{font-family:Arial;background:#f2f6fc;margin:0;text-align:center;color:#222}
+header{background:#123d70;color:white;padding:25px}
+.card{background:white;margin:20px auto;padding:22px;border-radius:12px;max-width:550px}
+.price{font-size:30px;color:green;font-weight:bold}
+.qr{width:230px;max-width:90%}
+button,.wa{background:#08783d;color:white;padding:13px 20px;border:0;border-radius:7px;text-decoration:none;display:inline-block;margin:8px}
+</style>
+</head>
+<body>
+<header>
+<h1>Education Suvidha</h1>
+<p>B.Ed Bridge Course – Online Study Material</p>
+</header>
+<div class="card">
+<h2>Complete B.Ed Bridge Course</h2>
+<p>अध्ययन सामग्री और परीक्षा की तैयारी</p>
+<p class="price">₹799</p>
+</div>
+<div class="card">
+<h2>भुगतान करें</h2>
+<p>QR कोड स्कैन करके भुगतान करें</p>
+<img class="qr" src="payment-qr.jpg" alt="Payment QR Code">
+<p>UPI ID: paytmqr6u4w80@ptys</p>
+<button onclick="navigator.clipboard.writeText('paytmqr6u4w80@ptys').then(()=>alert('UPI ID कॉपी हो गई'))">UPI ID कॉपी करें</button>
+<p>भुगतान के बाद रसीद भेजें:</p>
+<a class="wa" href="https://wa.me/919084268124?text=Namaste%2C%20payment%20ki%20raseed%20bhej%20raha%20hoon">WhatsApp पर रसीद भेजें</a>
+<p>भुगतान की पुष्टि संचालक करेगा।</p>
+</div>
+<div class="card">
+<h2>PDF अध्ययन सामग्री</h2>
+<p>कोर्स की PDF सामग्री जल्द जोड़ी जाएगी।</p>
+<p>पुष्टि के बाद अधिकृत संचालक सामग्री उपलब्ध कराएगा।</p>
+</div>
+<div class="card">
+<h2>संपर्क</h2>
+<p>WhatsApp: 9084268124</p>
+</div>
+</body>
+</html>
